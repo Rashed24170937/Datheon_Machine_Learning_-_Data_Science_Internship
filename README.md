@@ -13,17 +13,17 @@ This repository has my submissions for the Datheon Machine Learning & Data Scien
 
 ```
 .
-├── README.md
-├── requirements.txt
 ├── data/
 │   ├── Task_1_Dataset_file.csv
 │   ├── Task_2_Dataset_file.csv
 │   ├── Task_3_Dataset_file.csv
 │   └── Task_4_Dataset_file.csv
+├── README.md
 ├── Task_1_Iris_Multi_Class_Classification.ipynb
 ├── Task_2_California_Housing_Price_Regression.ipynb
 ├── Task_3_Churn_Classifier.ipynb
 └── Task_4_Sentiment_NLP.ipynb
+├── requirements.txt
 ```
 
 ---
@@ -179,7 +179,9 @@ Classifying customer reviews as positive or negative with Multinomial Naive Baye
 Python, Pandas, NumPy, scikit-learn, imbalanced-learn (SMOTE), XGBoost, NLTK, statsmodels, Seaborn, Matplotlib
 
 ## Author
-**Rashed Al Hasan**
-Computer Science & Engineering undergraduate, Hangzhou Dianzi University
+**RASHED AL HASAN**,
+Computer Science & Technology, Undergraduate, Hangzhou Dianzi University
 
 GitHub: https://github.com/Rashed24170937
+
+Linkedin: www.linkedin.com/in/rashedalhasan24170937
